@@ -1,0 +1,21 @@
+{
+  "name": "PAFHI",
+  "symbol": "PAFHI",
+  "description": "PAFHI is a fungible SPL token on Solana. Initial issuance: 1,000,000,000 PAFHI. Additional issuance is controlled by the project's mint authority.",
+  "image": "https://raw.githubusercontent.com/pafhii/pafhi-token-assets/main/assets/pafhi-logo.png",
+  "properties": {
+    "category": "image",
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/pafhii/pafhi-token-assets/main/assets/pafhi-logo.png",
+        "type": "image/png"
+      }
+    ]
+  },
+  "attributes": [
+    { "trait_type": "Network", "value": "Solana" },
+    { "trait_type": "Token standard", "value": "SPL" },
+    { "trait_type": "Decimals", "value": "9" },
+    { "trait_type": "Initial supply", "value": "1,000,000,000 PAFHI" }
+  ]
+}
